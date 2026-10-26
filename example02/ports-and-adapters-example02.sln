@@ -13,6 +13,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Adapters.Persistence.EventS
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Adapters.Persistence.EventStore.Tests", "test\Adapters.Persistence.EventStore.Tests\Adapters.Persistence.EventStore.Tests.csproj", "{7069C9B8-DEB5-403D-B492-9A5799ECFC0A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Adapters.Persistence.EventStoreV2.Tests", "Adapters.Persistence.EventStoreV2.Tests\Adapters.Persistence.EventStoreV2.Tests.csproj", "{F7F0983A-8CB9-464A-882C-FB9D8033CAFB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Adapters.Persistence.EventStoreV2", "Adapters.Persistence.EventStoreV2\Adapters.Persistence.EventStoreV2.csproj", "{0794819D-3ECB-434C-8213-44E3EAB48BA3}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -39,6 +43,14 @@ Global
 		{7069C9B8-DEB5-403D-B492-9A5799ECFC0A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7069C9B8-DEB5-403D-B492-9A5799ECFC0A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7069C9B8-DEB5-403D-B492-9A5799ECFC0A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7F0983A-8CB9-464A-882C-FB9D8033CAFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7F0983A-8CB9-464A-882C-FB9D8033CAFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7F0983A-8CB9-464A-882C-FB9D8033CAFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7F0983A-8CB9-464A-882C-FB9D8033CAFB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0794819D-3ECB-434C-8213-44E3EAB48BA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0794819D-3ECB-434C-8213-44E3EAB48BA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0794819D-3ECB-434C-8213-44E3EAB48BA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0794819D-3ECB-434C-8213-44E3EAB48BA3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

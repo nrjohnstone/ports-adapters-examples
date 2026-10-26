@@ -4,6 +4,7 @@ using System.Linq;
 using System.Net;
 using System.Text;
 using Domain.Entities;
+using Domain.Events;
 using Domain.Ports.Persistence;
 using EventStore.ClientAPI;
 using Newtonsoft.Json;
@@ -20,13 +21,13 @@ namespace Adapters.Persistence.EventStore
             {
                 connection.ConnectAsync().Wait();
 
-                var latestEvent = connection.ReadStreamEventsBackwardAsync(GetStreamName(bookOrder.Id),
+                StreamEventsSlice latestEvent = connection.ReadStreamEventsBackwardAsync(GetStreamName(bookOrder.Id),
                     0, 1, false).Result;
 
                 using (var transaction = connection.StartTransactionAsync(GetStreamName(bookOrder.Id), 
                     latestEvent.LastEventNumber).Result)
                 {
-                    var events = bookOrder.DequeueAllEvents();
+                    IReadOnlyCollection<IEvent> events = bookOrder.DequeueAllEvents();
 
                     foreach (var ev in events)
                     {

@@ -15,7 +15,8 @@ services:
 
   eventstore:
     image:
-      eventstore/eventstore:5.0.11-bionic
+      eventstore/eventstore:21.10.10-buster-slim
+    command: --insecure
     ports:
       - "2113:2113"
       - "1113:1113"
